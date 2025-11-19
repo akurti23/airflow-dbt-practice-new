@@ -1,0 +1,21 @@
+# dbt
+profiles.yml
+
+# Airflow
+airflow.db
+logs/
+webserver_config.py
+.env
+*.env
+
+# IDEs / OS
+.idea/
+.vscode/
+.DS_Store
+__pycache__/
+*.pyc
+
+# Secrets / keys
+*.pem
+*.key
+*.json   # be careful with this one – or use !service-account.json if needed
